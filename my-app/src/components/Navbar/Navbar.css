@@ -1,0 +1,119 @@
+/* Navbar background */
+.navbar {
+  background-color: white; /* bg-white */
+}
+
+/* Container */
+.navbar-inner {
+  display: flex; /* flex */
+  align-items: center; /* items-center */
+  font-weight: 500; /* font-medium */
+  justify-content: space-around; /* justify-around */
+}
+
+/* Logo container */
+.logo-container {
+  z-index: 50; /* z-50 */
+  padding: 1.25rem; /* p-5 */
+  width: 100%; /* w-full */
+  display: flex; /* flex */
+  justify-content: space-between; /* justify-between */
+}
+
+@media (min-width: 768px) {
+  .logo-container {
+    width: auto; /* md:w-auto */
+  }
+}
+
+/* Logo */
+.logo {
+  height: 2.25rem; /* h-9 */
+}
+
+@media (min-width: 768px) {
+  .logo {
+    cursor: pointer; /* md:cursor-pointer */
+  }
+}
+
+/* Menu icon */
+.menu-icon {
+  font-size: 1.875rem; /* text-3xl */
+}
+
+@media (min-width: 768px) {
+  .menu-icon {
+    display: none; /* md:hidden */
+  }
+}
+
+/* Desktop nav links */
+.nav-links {
+  display: none; /* hidden */
+  list-style: none;
+  text-transform: uppercase; /* uppercase */
+  gap: 2rem; /* gap-8 */
+  font-family: Poppins, sans-serif; /* font-[Poppins] */
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex; /* md:flex */
+  }
+}
+
+/* Desktop nav link items */
+.nav-link {
+  padding: 1.75rem 0.75rem; /* py-7 px-3 */
+  display: inline-block; /* inline-block */
+  text-decoration: none;
+}
+
+/* Desktop button */
+.nav-button {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .nav-button {
+    display: block; /* md:block */
+  }
+}
+
+/* Mobile nav */
+.mobile-nav {
+  display: block;
+  background-color: white; /* bg-white */
+  position: fixed; /* fixed */
+  width: 100%; /* w-full */
+  top: 0; /* top-0 */
+  bottom: 0; /* bottom-0 */
+  overflow-y: auto; /* overflow-y-auto */
+  padding-top: 6rem; /* py-24 */
+  padding-left: 1rem; /* pl-4 */
+  transition: left 0.5s; /* duration-500 */
+  left: -100%;
+}
+
+.mobile-nav.open {
+  left: 0; /* left-0 */
+}
+
+@media (min-width: 768px) {
+  .mobile-nav {
+    display: none; /* md:hidden */
+  }
+}
+
+/* Mobile nav links */
+.mobile-nav .nav-link {
+  padding: 1.75rem 0.75rem; /* py-7 px-3 */
+  display: inline-block; /* inline-block */
+}
+
+/* Mobile button */
+.mobile-button {
+  padding: 1.25rem 0; /* py-5 */
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Sørger for at siden skalerer riktig på mobil -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+
+    <!-- Importerer Ionicons-ikonene (modulversjon for moderne nettlesere) -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+
+    <!-- Importerer Ionicons for eldre nettlesere som ikke støtter ES-moduler -->
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+
+  <body>
+    <!-- Her monteres hele React-applikasjonen -->
+    <div id="root"></div>
+
+    <!-- Kobler React-prosjektet til HTML-filen ved å laste inn main.jsx -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
